@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   py_ver: PY_VER
-  version: "0.14.0"
+  version: "0.15.0"
 
 package:
   name: sumy
@@ -10,7 +10,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/s/sumy/sumy-${{ version }}.tar.gz
-    sha256: 7bcd5267dda475a80aa85699afd04ed3c2f960e76e91de1b66fedda72d8e35ca
+    sha256: 168f4ba55432fa6faf2e564ce4e3764c25ccc84d94234853c12ffe575eea2f8b
 
 
 build:
